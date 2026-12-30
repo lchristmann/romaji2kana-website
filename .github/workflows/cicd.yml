@@ -17,7 +17,7 @@ jobs:
     # Have the GitHub Runner use a Windows VM, because the Tailwind CSS standalone executable is a `tailwindcss-windows-x64.exe` (which I use locally, too)
     runs-on: windows-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
 
     - name: Compile and minify CSS for production
       run: .\tailwindcss.exe -i css/input.css -o css/output.css --minify
